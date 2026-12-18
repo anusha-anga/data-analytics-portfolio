@@ -1,118 +1,77 @@
-# Data Analytics Portfolio
+# Data Analytics Portfolio | Anusha Anga
 
-Welcome to my Data Analytics Portfolio!
+Welcome to my Data Analytics portfolio. I have an **MBA in Finance & Operations Management** and a background in administration and operations. I build practical analytics projects to investigate business questions, evaluate performance, and communicate evidence-based findings.
 
-I am an MBA graduate in Finance and Operations Management with experience in administration and operations. I am building my career in Data Analytics by applying analytical techniques to practical business problems and developing projects using real-world datasets.
+**Career interests:** Data Analyst · Business Analyst · MIS/Reporting Analyst · Operations Analyst  
+**Location:** India · Open to entry-level opportunities, remote work, and relocation
 
-My goal is to transform raw data into meaningful insights that support business decisions, improve operational performance and identify opportunities for improvement.
-
-## About Me
-
-- **Education:** MBA – Finance & Operations Management
-- **Background:** Administration and Operations
-- **Career Interests:** Data Analyst | Business Analyst | Operations Analyst
-- **Location:** India
-- **Open to:** Entry-level opportunities, remote work and relocation
+- **[GitHub Profile](https://github.com/anusha-anga)**
+- **[Browse all project repositories](https://github.com/anusha-anga?tab=repositories)**
 
 ## Technical Skills
 
-| Category | Skills |
+| Area | Tools and techniques |
 |---|---|
-| SQL | Joins, CTEs, Subqueries, Window Functions, Aggregations |
-| Microsoft Excel | Data Cleaning, Formulas, PivotTables, KPI Reporting, Dashboards |
-| Power BI | Data Modelling, DAX, Interactive Dashboards |
-| Tableau | Data Visualisation, Calculated Fields, Dashboard Development |
-| Python | Python Fundamentals, NumPy, pandas, Matplotlib |
-| Data Analytics | Data Cleaning, Exploratory Data Analysis, KPI Analysis, Business Insights |
+| SQL | Joins, CTEs, subqueries, window functions, aggregations |
+| Excel | Data cleaning, formulas, PivotTables, KPI reporting, dashboards |
+| Power BI | Data modelling, DAX, interactive dashboards |
+| Tableau | Data visualisation, calculated fields, dashboard development |
+| Python | Python fundamentals, NumPy, pandas, Matplotlib |
+| Analytics | Data validation, exploratory analysis, KPI analysis, business insights |
 
 ## Portfolio Projects
 
-### Project 1: SuperStore Sales & Profitability Analysis
-
+### 1. [SuperStore Sales & Profitability Analysis](https://github.com/anusha-anga/superstore-sales-profitability-analysis)
 **Tool:** Microsoft Excel
 
-Analysed e-commerce transaction data to evaluate sales performance, profitability and regional business performance.
+Analysed e-commerce transaction data to review sales, profitability, regional performance, products, and business KPIs.
 
-**Key areas:**
-- Sales and revenue analysis
-- Profit and profit margin calculations
-- Regional performance comparison
-- Order and product analysis
-- KPI reporting and dashboard development
+**Project work:** Revenue and profit metrics · Regional and product comparisons · PivotTable analysis · Dashboard reporting  
+**Note:** The repository documents data-quality checks and reconciliation items that should be considered before treating summary values as final.
 
-[View Project on GitHub](https://github.com/anushaedvedica-art/superstore-sales-profitability-analysis)
+### 2. [NHS Outpatient Activity & Non-Attendance Analysis](https://github.com/anusha-anga/nhs-outpatient-activity-analysis)
+**Tools:** Power BI · Tableau · Excel
 
-### Project 2: NHS Outpatient Activity & Non-Attendance Analysis
+Analysed 2025–26 NHS outpatient activity and Did Not Attend (DNA) patterns, including provider-level comparisons and interactive dashboards.
 
-**Tools:** Power BI, Tableau, Excel
+**Project work:** Activity and DNA KPIs · Provider comparisons · Dashboard reporting  
+**Note:** Reporting levels overlap; suppressed values and provider risk classifications have documented interpretation limits.
 
-Analysed NHS outpatient activity and Did Not Attend (DNA) patterns using the 2025–26 outpatient activity dataset.
+### 3. [Help Desk Ticket Analysis](https://github.com/anusha-anga/help-desk-ticket-analysis)
+**Tools:** Python · pandas · Matplotlib
 
-**Key areas:**
-- Outpatient activity analysis
-- DNA rate calculation
-- Provider-level performance analysis
-- Provider risk and priority classification
-- Interactive dashboard development
+Performed descriptive analysis of 43,352 help desk tickets, exploring ticket volume, issue type, priority, status, and recorded resolution time.
 
-[View Project on GitHub](https://github.com/anushaedvedica-art/nhs-outpatient-activity-analysis)
+**Project work:** Data inspection · Ticket trend analysis · 14 charts · Findings and recommendations  
+**Key data consideration:** About 60% of records have an unknown priority. Long recorded resolution times require validation before interpreting them as current service delays.
 
-### Project 3: Customer Churn & Retention Analysis
+### 4. [Retail Sales & Inventory Performance Analysis](https://github.com/anusha-anga/retail-sales-inventory-analysis)
+**Tools:** Python/CSV analysis · MySQL schema and SQL files · HTML dashboard
 
-**Status:** Completed – GitHub publication pending
+Audited and analysed a retail sales and inventory sample, with documented KPI definitions, data-quality checks, and an interactive dashboard.
 
-Analysed customer churn patterns to understand customer retention and identify customer segments with higher churn rates.
+**[Open the interactive HTML dashboard](https://anusha-anga.github.io/retail-sales-inventory-analysis/dashboard.html)** · [View project repository](https://github.com/anusha-anga/retail-sales-inventory-analysis)
 
-**Key areas:**
-- Customer churn analysis
-- Tenure-based churn analysis
-- Contract and payment method analysis
-- Customer segmentation
-- Retention-related business insights
+**Implementation status:** The analysis and audit are documented. MySQL CSV loading was blocked by the local LOCAL INFILE setting, so imported-table SQL analysis was not completed. The Power BI report is still unfinished; the repository documents this clearly.
 
-### Project 4: Customer Service & Operations Analysis
+### 5. Customer Churn & Retention Analysis
+**Status:** Project completed; GitHub publication pending
 
-**Status:** In Progress
-
-Developing a Python-based analysis project focused on customer service performance and operational efficiency.
-
-**Planned analysis areas:**
-- Customer support ticket analysis
-- Resolution and pending ticket monitoring
-- Service performance KPIs
-- Operational trends and visualisations
-- Evidence-based business recommendations
+Analysed customer churn patterns by tenure, contract, and payment method to identify customer segments with higher churn and explore retention-related business questions. A public project link will be added after publication.
 
 ## Professional Background
 
-I have experience in educational administration and operations, including:
-
-- Admissions and student record management
-- Fee collection and attendance monitoring
-- Operational coordination and reporting
-- Administrative documentation
-- Communication and stakeholder coordination
-
-This experience has helped me develop an understanding of operational processes, data accuracy and performance monitoring.
+My administration and operations experience includes admissions and student records, fee collection, attendance monitoring, operational coordination, reporting, documentation, and stakeholder communication. This background helps me connect analytical work with practical business processes and performance questions.
 
 ## Education
 
-**MBA – Finance & Operations Management**  
-2024
-
-**Bachelor of Commerce (B.Com)**  
-2021
+- **MBA — Finance & Operations Management**, 2024
+- **Bachelor of Commerce (B.Com)**, 2021
 
 ## Career Objective
 
-Seeking opportunities as a Data Analyst, Business Analyst or Operations Analyst where I can apply my analytical, technical and operational knowledge to solve business problems and support data-driven decisions.
-
-## Continuous Learning
-
-I am continuously improving my skills through structured learning, practical exercises, portfolio projects and interview preparation.
+Seeking Data Analyst, Business Analyst, MIS/Reporting Analyst, or Operations Analyst opportunities where I can combine analytical, technical, and operational knowledge to solve business problems and support data-informed decisions.
 
 ---
 
-**Thank you for visiting my portfolio!**
-
-I welcome opportunities to learn, collaborate and contribute to data-driven business solutions.
+Thank you for visiting my portfolio.
