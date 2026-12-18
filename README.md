@@ -48,7 +48,8 @@ Performed descriptive analysis of 43,352 help desk tickets, exploring ticket vol
 **Project work:** Data inspection · Ticket trend analysis · 14 charts · Findings and recommendations  
 **Key data consideration:** About 60% of records have an unknown priority. Long recorded resolution times require validation before interpreting them as current service delays.
 
-### 4. [Retail Sales & Inventory Performance Analysis](https://github.com/anusha-anga/retail-sales-inventory-analysis)
+### 4. Retail Sales & Inventory Performance Analysis
+**[Open Live Project Website](https://anusha-anga.github.io/retail-sales-inventory-analysis/)** · [View GitHub Repository](https://github.com/anusha-anga/retail-sales-inventory-analysis)
 **Tools:** Python/CSV analysis · MySQL schema and SQL files · HTML dashboard
 
 Audited and analysed a retail sales and inventory sample, with documented KPI definitions, data-quality checks, and an interactive dashboard.
