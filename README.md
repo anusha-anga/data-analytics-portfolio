@@ -30,7 +30,8 @@ Analysed e-commerce transaction data to review sales, profitability, regional pe
 **Project work:** Revenue and profit metrics · Regional and product comparisons · PivotTable analysis · Dashboard reporting  
 **Note:** The repository documents data-quality checks and reconciliation items that should be considered before treating summary values as final.
 
-### 2. [NHS Outpatient Activity & Non-Attendance Analysis](https://github.com/anusha-anga/nhs-outpatient-activity-analysis)
+### 2. NHS Outpatient Activity & Non-Attendance Analysis
+**[Open Live Project Website](https://anusha-anga.github.io/nhs-outpatient-activity-analysis/)** · [View GitHub Repository](https://github.com/anusha-anga/nhs-outpatient-activity-analysis)
 **Tools:** Power BI · Tableau · Excel
 
 Analysed 2025–26 NHS outpatient activity and Did Not Attend (DNA) patterns, including provider-level comparisons and interactive dashboards.
