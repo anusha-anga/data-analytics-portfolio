@@ -21,7 +21,8 @@ Welcome to my Data Analytics portfolio. I have an **MBA in Finance & Operations 
 
 ## Portfolio Projects
 
-### 1. [SuperStore Sales & Profitability Analysis](https://github.com/anusha-anga/superstore-sales-profitability-analysis)
+### 1. SuperStore Sales & Profitability Analysis
+**[Open Live Project Website](https://anusha-anga.github.io/superstore-sales-profitability-analysis/)** · [View GitHub Repository](https://github.com/anusha-anga/superstore-sales-profitability-analysis)
 **Tool:** Microsoft Excel
 
 Analysed e-commerce transaction data to review sales, profitability, regional performance, products, and business KPIs.
