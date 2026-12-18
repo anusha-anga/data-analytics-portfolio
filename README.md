@@ -39,7 +39,8 @@ Analysed 2025–26 NHS outpatient activity and Did Not Attend (DNA) patterns, in
 **Project work:** Activity and DNA KPIs · Provider comparisons · Dashboard reporting  
 **Note:** Reporting levels overlap; suppressed values and provider risk classifications have documented interpretation limits.
 
-### 3. [Help Desk Ticket Analysis](https://github.com/anusha-anga/help-desk-ticket-analysis)
+### 3. Help Desk Ticket Analysis
+**[Open Live Project Website](https://anusha-anga.github.io/help-desk-ticket-analysis/)** · [View GitHub Repository](https://github.com/anusha-anga/help-desk-ticket-analysis)
 **Tools:** Python · pandas · Matplotlib
 
 Performed descriptive analysis of 43,352 help desk tickets, exploring ticket volume, issue type, priority, status, and recorded resolution time.
